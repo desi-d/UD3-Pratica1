@@ -1,0 +1,1 @@
+Este archivo no será registrado en el commit
